@@ -4,7 +4,7 @@ Projeto final do curso de Cibersegurança da **Santander & DIO**, evoluindo o **
 
 ---
 
-## 🎯 Especialização do Agente
+## Especialização do Agente
 
 O agente base foi especializado para **análise de vulnerabilidades e segurança defensiva** porque, em vez de apenas entregar respostas prontas, um profissional de segurança precisa entender o contexto, avaliar o risco e validar a mitigação.
 
@@ -16,7 +16,7 @@ Com as novas instruções, o **GuardAI**:
 
 ---
 
-## 📁 Arquivos Criados e Alterados
+## Arquivos Criados e Alterados
 
 - `skills/vulnerability-analysis/SKILL.md` — Roteiro passo a passo de análise de vulnerabilidades e regras defensivas (`Nunca` / `Sempre`).
 - `skills/vulnerability-analysis/README.md` — Documentação da skill para leitura humana.
@@ -28,7 +28,7 @@ Com as novas instruções, o **GuardAI**:
 
 ---
 
-## 🚀 Como Rodar o Agente
+## Como Rodar o Agente
 
 1. Certifique-se de ter o **Hermes** instalado e configurado no PATH do sistema.
 2. Abra o terminal **na pasta raiz do projeto** (`dio-agent-main`).
@@ -42,7 +42,7 @@ hermes
 
 ---
 
-## 🧪 Teste Prático Realizado (`app.py`)
+## Teste Prático Realizado (`app.py`)
 
 1. **Identificação:** No `agent/app.py` original, a consulta SQL concatenava diretamente `usuario` e `senha` via f-string, permitindo **SQL Injection** (mapeado para **MITRE ATT&CK T1190 — Exploit Public-Facing Application**).
 2. **Correção:** A consulta foi reescrita utilizando **queries parametrizadas (`?`)** e fechamento seguro da conexão.
@@ -50,6 +50,6 @@ hermes
 
 ---
 
-## ✨ Melhoria Aplicada
+## Melhoria Aplicada
 
 Além de reproduzir a estrutura base da aula, o projeto inclui **validação automatizada com testes unitários (`tests/test_app.py`)** para garantir que a vulnerabilidade de SQL Injection continue mitigada após alterações no código, além do refinamento iterativo da skill com o próprio agente.
