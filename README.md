@@ -53,3 +53,5 @@ hermes
 ## Melhoria Aplicada
 
 Além de reproduzir a estrutura base da aula, o projeto inclui **validação automatizada com testes unitários (`tests/test_app.py`)** para garantir que a vulnerabilidade de SQL Injection continue mitigada após alterações no código, além do refinamento iterativo da skill com o próprio agente.
+
+---
