@@ -53,16 +53,3 @@ hermes
 ## Melhoria Aplicada
 
 Além de reproduzir a estrutura base da aula, o projeto inclui **validação automatizada com testes unitários (`tests/test_app.py`)** para garantir que a vulnerabilidade de SQL Injection continue mitigada após alterações no código, além do refinamento iterativo da skill com o próprio agente.
-
----
-
-## Evidências (Prints)
-
-- **Análise do `app.py` vulnerável (identificação + MITRE ATT&CK T1190):**
-  > *(Cole aqui o print da análise no Hermes)*
-
-- **Validação após a correção e testes passando:**
-  > *(Cole aqui o print da nova varredura + `unittest` passando)*
-
-- **Agente perguntando contexto antes de agir:**
-  > *(Cole aqui o print do agente fazendo perguntas antes de sugerir comandos)*
